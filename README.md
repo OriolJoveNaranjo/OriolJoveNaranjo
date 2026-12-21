@@ -126,11 +126,6 @@ para trabajar en equipo y motivación por seguir creciendo profesionalmente.
 Desarrollo de aplicaciones Android con Kotlin y Jetpack Compose,
 consumo de APIs REST y arquitectura MVVM.
 
-### 🔐 EndpointWatch
-Aplicación web de gestión de incidentes de seguridad desarrollada
-con Django y PostgreSQL, con autenticación, control de acceso,
-validación de datos y pruebas automatizadas.
-
 ### 🐳 Infraestructura automatizada
 Creación y configuración de entornos virtualizados mediante Vagrant
 y Ansible, despliegue de servicios con Docker Swarm y gestión del
